@@ -134,3 +134,10 @@ figure .img,.rows .img,.band .img,.frames .img{background:var(--deep);clip-path:
 .contact{background:linear-gradient(120deg,#8f1018,#2a070b)}
 @media(max-width:760px){.stage .img{aspect-ratio:16/9}.rows li,.rows li:nth-child(3){grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.skills h2{font-size:10.5vw}}
+
+/* projects */
+.cards li{display:flex;flex-direction:column;gap:8px}
+.shot{aspect-ratio:16/10;margin-bottom:8px}
+.shot.billify{background:#050505}.shot.billify img{object-fit:contain}
+.links{display:flex;gap:24px;margin-top:auto;padding-top:8px}
+.links a{color:var(--cyan);font-weight:600}

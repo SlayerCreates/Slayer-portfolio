@@ -48,23 +48,23 @@ export function Section({ id, title, children }) {
 }
 
 export function Projects() {
-  if (!projects.length) return (
-    <div className="empty">
-      <Img name="work" className="poster" alt="Black and green SLAYER poster" />
-      <h3>Something is being crafted.</h3>
-      <p>Projects will appear here when they are ready. Until then, say hello on Telegram.</p>
-    </div>
-  );
   return (
-    <ul className="cards">
-      {projects.map((p) => (
-        <li key={p.title}>
-          <h3>{p.url ? <a href={p.url} target="_blank" rel="noreferrer">{p.title}</a> : p.title}</h3>
-          <p>{p.summary}</p>
-          <small>{p.stack?.join(', ')}</small>
-        </li>
-      ))}
-    </ul>
+    <>
+      <Img name="work" className="poster" alt="Black and green SLAYER poster" />
+      <ul className="cards">
+        {projects.map((p) => (
+          <li key={p.title}>
+            <Img name={p.image} className={`shot ${p.image}`} alt={`${p.title} cover`} />
+            <h3>{p.title}</h3>
+            <p>{p.summary}</p>
+            <div className="links">
+              <a href={p.url} target="_blank" rel="noreferrer" aria-label={`${p.title} live site`}>Live site</a>
+              <a href={p.repo} target="_blank" rel="noreferrer" aria-label={`${p.title} code on GitHub`}>GitHub</a>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }
 

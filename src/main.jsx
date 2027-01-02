@@ -67,13 +67,14 @@ function App() {
         </Section>
         <Section id="work" title="Projects"><Projects /></Section>
         <Section id="contact" title="Let’s talk">
-          <p className="lead">Have an idea or a question? Message me on Telegram.</p>
+          <p className="lead">Have an idea or a question? Message me on Telegram, or see my code on GitHub.</p>
           <Telegram>Message {profile.telegram.handle}</Telegram>
+          <a className="btn" href={profile.github} target="_blank" rel="noreferrer">GitHub: SlayerCreates</a>
         </Section>
       </main>
       <footer>
         <div className="giant"><Wordmark /></div>
-        <div><span>{profile.title}</span><a href={profile.telegram.url} target="_blank" rel="noreferrer">Telegram</a><a href="#home">Back to top</a></div>
+        <div><span>{profile.title}</span><a href={profile.telegram.url} target="_blank" rel="noreferrer">Telegram</a><a href={profile.github} target="_blank" rel="noreferrer">GitHub</a><a href="#home">Back to top</a></div>
       </footer>
     </>
   );
